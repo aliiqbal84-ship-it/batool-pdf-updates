@@ -1,6 +1,6 @@
-# Batool PDF updates
+# BatoolPDF updates
 
-This repository publishes updates for the Batool PDF reader for Windows.
+This repository publishes updates for the BatoolPDF reader for Windows.
 
 - `stable/update.json` is the update description, and `stable/update.json.minisig` is its signature.
   The reader checks both against the update key built into it and ignores anything that fails the
